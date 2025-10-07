@@ -1,0 +1,63 @@
+.card-1 {
+  border-top: 5px solid #ff4f64;
+}
+
+.card-2 {
+  border-top: 5px solid #00a8e7;
+}
+
+.card-3 {
+  border-top: 5px solid #44c4a1;
+}
+
+.card-4 {
+  border-top: 5px solid #fcc200;
+}
+
+.card-item {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-bottom: 32px;
+  padding-top: 32px;
+  margin: 16px;
+  max-width: 90%;
+  list-style-type: none;
+}
+
+@media screen and (min-width: 768px) {
+  .card-item {
+    width: 45%;
+    max-width: 450px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .card-item {
+    width: 48%;
+  }
+}
+
+.card-title {
+  font-family: 'Roboto';
+  font-weight: bold;
+  font-size: 36px;
+  color: #171f46;
+}
+
+.card-description {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 24px;
+}
+
+.img-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.card-img {
+  height: 80px;
+  width: 75px;
+}
